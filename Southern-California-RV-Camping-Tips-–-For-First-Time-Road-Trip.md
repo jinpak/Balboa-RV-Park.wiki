@@ -1,8 +1,10 @@
 **Summary:**
+
 If you are looking simple ways to connect your loved ones with camping as a medium & if it is your first RV road trip, we'll tell you here that how you can cope with that situation. 
 
 **Article:**
-If you are one of RV travelers, then you must aware of two things that RV travel joins two of America's favorite past times, including camping & road tripping. If it is your first time RV camping road trip, don't let stop you from exploring the nature & open roads. Beyond the stops that you have plotted on the GPS, RVing lets you change the directions, head off on unfamiliar roads or spend the night in the state park. Check out the following RV camping tips, research your favorite road trip & embark your first camping trip to Southern California RV camping. You would not be disappointed. Have a look:
+
+If you are one of RV travelers, then you must aware of two things that RV travel joins two of America's favorite past times, including camping & road tripping. If it is your first time RV camping road trip, don't let stop you from exploring the nature & open roads. Beyond the stops that you have plotted on the GPS, RVing lets you change the directions, head off on unfamiliar roads or spend the night in the state park. Check out the following RV camping tips, research your favorite road trip & embark your first camping trip to [Southern California RV Camping](https://www.balboarvpark.com/). You would not be disappointed. Have a look:
 
 Before taking off, it is important to aware of your RV inside & outside. Does it have proper covering? What extra amenities & facilities do you need in order to bring with you or pick up on the roads to Southern California in order to create the perfect road trip? 
 
@@ -25,4 +27,5 @@ The more well-educated you feel regarding your trip, the better your trip will b
 8. One of the most important items that you should never forget & must always carry is a lantern, flashlight or torch. That is very handy in emergency situations. 
 
 **Resource Box:**
+
 The Balboa RV Park is one of an ideal Southern California RV Parks, located in Los Angeles. To know more about us, please visit www.balboarvpark.com 
