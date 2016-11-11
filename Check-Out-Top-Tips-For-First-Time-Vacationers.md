@@ -25,4 +25,4 @@ Bear in mind, you may not have access to all your regular utensils & equipment. 
 If you are planning to go for a solo trip, then you need to touch with experienced campers, especially you are a newbie. As they may share valuable experience. 
 
 **7.Consider An Upgrade**
-If you are still not convinced, there are suitable RV Parks near **Universal Studios Hollywood **that come with full-fledged amenities. [Universal Studios Hollywood](https://www.balboarvpark.com/)
+If you are still not convinced, there are suitable RV Parks near [Universal Studios Hollywood](https://www.balboarvpark.com/) that come with full-fledged amenities.
